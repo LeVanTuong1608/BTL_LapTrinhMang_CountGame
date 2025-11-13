@@ -1,4 +1,4 @@
-.lblItemUserHistory{
+.lblItemUserHistory {
     --fx-background-color: rgba(255, 23, 23, 0);
     -fx-text-fill: rgba(221, 244, 21, 1);
     -fx-font-family: "Be Vietnam Pro";
@@ -6,7 +6,7 @@
     -fx-font-size: 14px;
 }
 
-.lblItemHistory{
+.lblItemHistory {
     --fx-background-color: rgba(255, 23, 23, 0);
     -fx-text-fill: rgba(217, 223, 165, 1);
     -fx-font-size: 13px;
@@ -15,7 +15,7 @@
     -fx-alignment: center-left;
 }
 
-.lblItemSttHistory{
+.lblItemSttHistory {
     -fx-background-color: rgba(255, 23, 23, 0);
     -fx-text-fill: rgba(217, 223, 165, 1);
     -fx-font-size: 13px;
@@ -25,19 +25,19 @@
     -fx-alignment: center;
 }
 
-.hBox-ItemHistory{
+.hBox-ItemHistory {
     --fx-background-color: transparent;
 }
 
-.hBox-ItemHistory:hover{
+.hBox-ItemHistory:hover {
     -fx-background-color: rgba(146, 250, 250, 0.2);
 }
 
-.line{
+.line {
     -fx-background-color: rgba(248, 13, 13, 0.5);
 }
 
-.title-lable{
+.title-lable {
     -fx-text-fill: rgb(251, 51, 51);
     -fx-font-size: 15px;
     -fx-font-family: "Be Vietnam Pro";
@@ -45,7 +45,7 @@
     -fx-alignment: center-left;
 }
 
-.title-lable-home{
+.title-lable-home {
     -fx-text-fill: rgb(251, 51, 51);
     -fx-font-size: 18px;
     -fx-font-family: "Be Vietnam Pro";
@@ -53,7 +53,7 @@
     -fx-alignment: center;
 }
 
-.point{
+.point {
     --fx-background-color: rgba(255, 23, 23, 0);
     -fx-text-fill: #241C7C;
     -fx-font-size: 16px;
@@ -63,7 +63,7 @@
     -fx-alignment: center;
 }
 
-.title-lable-name{
+.title-lable-name {
     -fx-text-fill: rgb(251, 51, 51);
     -fx-font-size: 15px;
     -fx-font-family: "Be Vietnam Pro";
@@ -74,6 +74,11 @@
 .choice-box {
     -fx-background-color: transparent;
     -fx-border-color: transparent;
+    /* -fx-cursor: hand; */
+}
+
+.choice-box:hover {
+    -fx-background-color: transparent;
 }
 
 /* Style cho mũi tên dropdown */
@@ -94,28 +99,42 @@
     -fx-background-color: rgba(154, 209, 232, 0.5);
 }
 
-.choice-box .menu-item > .label {
-    -fx-text-fill: #cf3232;
-    -fx-font-family: "Be Vietnam Pro";
-    -fx-font-weight: 700;
-    -fx-font-size: 24px;
+.choice-box .menu-item {
+    /* -fx-cursor: hand; */
 }
 
-.choice-box .menu-item:focused > .label {
+.choice-box .menu-item:hover {
+    /* -fx-cursor: hand; */
+}
+
+
+.choice-box .menu-item>.label {
     -fx-text-fill: #cf3232;
     -fx-font-family: "Be Vietnam Pro";
     -fx-font-weight: 700;
     -fx-font-size: 24px;
+    /* -fx-cursor: hand; */
+}
+
+.choice-box .menu-item:focused>.label {
+    -fx-text-fill: #cf3232;
+    -fx-font-family: "Be Vietnam Pro";
+    -fx-font-weight: 700;
+    -fx-font-size: 24px;
+    /* -fx-cursor: hand; */
+}
+
+.choice-box .menu-item:hover>.label {
+    /* -fx-cursor: hand; */
 }
 
 .line-rank {
     -fx-background-color: linear-gradient(to right,
-        rgba(152, 141, 71, 0.1) 0%,
-        rgba(152, 141, 71, 0.3) 20%,
-        rgba(152, 141, 71, 0.8) 50%,
-        rgba(152, 141, 71, 0.3) 80%,
-        rgba(152, 141, 71, 0.1) 100%
-    );
+            rgba(152, 141, 71, 0.1) 0%,
+            rgba(152, 141, 71, 0.3) 20%,
+            rgba(152, 141, 71, 0.8) 50%,
+            rgba(152, 141, 71, 0.3) 80%,
+            rgba(152, 141, 71, 0.1) 100%);
 }
 
 /* Tắt thanh cuộn ngang cho ScrollPane */

@@ -54,10 +54,10 @@ public class ObjectWrapper implements Serializable {
     // client yêu cầu cập nhật lại danh sách client rảnh
     public static final int UPDATE_WAITING_LIST_REQUEST = 24;
 
-    public static final int GET_HISTORY = 40;
-    public static final int GET_RANKING = 41;
-    public static final int SERVER_SEND_HISTORY = 42;
-    public static final int SERVER_SEND_RANKING = 43;
+    public static final int GET_HISTORY = 40; // client request lịch sử trận đấu
+    public static final int GET_RANKING = 41; // client request bảng xếp hạng
+    public static final int SERVER_SEND_HISTORY = 42; // server gửi lịch sử trận đấu cho client
+    public static final int SERVER_SEND_RANKING = 43; // server gửi bảng xếp hạng cho client
 
     // server gửi kết quả hiển thị cho result form
     public static final int GET_RESULT = 33;

@@ -18,7 +18,7 @@ public class ServerCtr {
     private ServerListening myListening;
     private ArrayList<ServerProcessing> myProcess;
 //    private IPAddress myAddress = new IPAddress("localhost", 8888);
-    private IPAddress myAddress = new IPAddress("26.161.164.36", 8888);
+    private IPAddress myAddress = new IPAddress("26.255.154.5", 8888);
 
     public ServerCtr(ServerMainFrm view) {
         myProcess = new ArrayList<ServerProcessing>();
